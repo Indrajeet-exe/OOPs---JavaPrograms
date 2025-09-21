@@ -1,0 +1,19 @@
+Short Questions 2 Marks
+
+1 - Discuss Generic programming in java.
+*2 - Define ServerSocket in java.
+3 - Compare thread based and process based multitasking in java.
+4 - Explain types of ways to create thread in Java.
+5 - Explain generic programming concepts in Java.
+6 - Differentiate usage of ‘Runnable’ and ‘Thread’ for Multithreading.
+
+Long Questions 7 Marks
+
+1 - Discuss Synchronizing threads and Daemon Threads.
+*2 - What is Open Data Base Connectivity (JDBC)? How it is used in java data base connectivity.
+3 - What do you mean by generics in java? Explain advantage and disadvantage of genetic programming in java.
+4 - Write generic Java program that display sum if pass numeric data and merge text if pass string data.
+5 - Describe how inter- thread communication is takes place in java withthread life cycle diagram?
+6 - Discuss generic bounded class with the help of an suitable example.
+7 - What is thread? Explain life cycle of a thread with proper diagram
+8 - What is the difference between process based and thread-based Multitasking? Give the two ways by which a thread can be created using Java. Write a short program to demonstrate the creation of a new thread by extending the thread class.
